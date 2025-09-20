@@ -1,0 +1,13 @@
+use cosmwasm_schema::write_api;
+
+use reward_nft_factory::{
+    ExecuteMsg, InstantiateMsg, QueryMsg,
+};
+
+fn main() {
+    write_api! {
+        instantiate: InstantiateMsg,
+        execute: ExecuteMsg,
+        query: QueryMsg,
+    }
+}
